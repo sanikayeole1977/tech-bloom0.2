@@ -1,0 +1,33 @@
+{
+  "name": "never-ending-club-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BUG_01 | WORST_UI | Ragebait UI Competition — The Never-Ending Club Registration Portal",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:client": "vite",
+    "dev:server": "node server/index.js",
+    "generate:sounds": "node scripts/generate-sounds.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "framer-motion": "^12.15.0",
+    "jspdf": "^3.0.1",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
